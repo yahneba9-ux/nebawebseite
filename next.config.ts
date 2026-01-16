@@ -7,8 +7,10 @@ const nextConfig: NextConfig = {
   output: "standalone",
 
   allowedDevOrigins: [
-    "http://localhost:3001",
-    "http://10.102.168.127:3001"
+    "http://localhost:3002",
+    "http://10.102.192.93:3002",
+    "http://10.102.192.93",
+    "http://localhost:3001"
   ],
 
   typescript: {

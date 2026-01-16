@@ -1,39 +1,27 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "../globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { notFound } from 'next/navigation';
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import { locales } from '@/i18n/config';
 
 export const metadata: Metadata = {
-  title: "TechMart - Modern E-Commerce Platform",
-  description: "Your trusted online shopping destination for quality products and exceptional service.",
-  keywords: ["e-commerce", "online shopping", "tech products", "electronics", "modern store"],
-  authors: [{ name: "TechMart Team" }],
+  title: "NEBA - Modern Platform",
+  description: "NEBA - Your trusted platform for quality services.",
+  keywords: ["neba", "platform", "modern"],
+  authors: [{ name: "NEBA Team" }],
   icons: {
     icon: "/logo.svg",
   },
   openGraph: {
-    title: "TechMart - Modern E-Commerce",
-    description: "Your trusted online shopping destination",
+    title: "NEBA - Modern Platform",
+    description: "Your trusted platform",
     type: "website",
   },
 };
 
-const locales = ['en', 'de', 'tr'];
-
-export default async function RootLayout({
+export default async function LocaleLayout({
   children,
   params
 }: Readonly<{
@@ -41,7 +29,7 @@ export default async function RootLayout({
   params: Promise<{ locale: string }>;
 }>) {
   const { locale } = await params;
-  
+
   if (!locales.includes(locale as any)) {
     notFound();
   }
@@ -50,9 +38,12 @@ export default async function RootLayout({
 
   return (
     <html lang={locale} suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}
-      >
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;700&family=Geist+Mono&display=swap" rel="stylesheet" />
+      </head>
+      <body className="antialiased bg-background text-foreground">
         <NextIntlClientProvider messages={messages}>
           {children}
           <Toaster />
