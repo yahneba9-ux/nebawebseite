@@ -145,7 +145,7 @@ const HomePageContent = ({ locale }: HomePageContentProps) => {
                 <div className="space-y-4">
                   <Badge className="bg-purple-100 text-purple-800 hover:bg-purple-200">
                     <Sparkles className="w-3 h-3 mr-1" />
-                    New Collection 2024
+                    New Collection 2026
                   </Badge>
                   <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
                     Tech That

@@ -13,6 +13,15 @@ const nextConfig: NextConfig = {
     "http://localhost:3001"
   ],
 
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com',
+      },
+    ],
+  },
+
   typescript: {
     ignoreBuildErrors: true,
   },

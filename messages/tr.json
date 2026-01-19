@@ -121,7 +121,11 @@
     "compare": "Karşılaştır",
     "cart": "Sepet",
     "checkout": "Ödeme",
-    "login_register": "Giriş / Kayıt"
+    "login_register": "Giriş / Kayıt",
+    "search": "Ara...",
+    "orders": "Siparişler",
+    "login": "Giriş",
+    "register": "Kayıt Ol"
   },
   "footer": {
     "about_us": "Hakkımızda",

@@ -121,7 +121,11 @@
     "compare": "Vergleichen",
     "cart": "Warenkorb",
     "checkout": "Kasse",
-    "login_register": "Anmelden / Registrieren"
+    "login_register": "Anmelden / Registrieren",
+    "search": "Suchen...",
+    "orders": "Bestellungen",
+    "login": "Anmelden",
+    "register": "Registrieren"
   },
   "footer": {
     "about_us": "Über uns",

@@ -121,7 +121,11 @@
     "compare": "Compare",
     "cart": "Cart",
     "checkout": "Checkout",
-    "login_register": "Login / Register"
+    "login_register": "Login / Register",
+    "search": "Search...",
+    "orders": "Orders",
+    "login": "Login",
+    "register": "Register"
   },
   "footer": {
     "about_us": "About Us",
